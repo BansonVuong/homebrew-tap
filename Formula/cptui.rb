@@ -5,22 +5,22 @@
 class Cptui < Formula
   desc "Terminal UI for testing competitive programming solutions."
   homepage "https://github.com/BansonVuong/competitive-programming-TUI"
-  version "0.1.6"
+  version "0.1.7"
 
   depends_on "gcc"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.6/cptui_0.1.6_darwin_amd64.tar.gz"
-      sha256 "c02f69fca8e7b9901e2963d534be97e4dcfdd80b58a424a0416891cb7fa63186"
+      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.7/cptui_0.1.7_darwin_amd64.tar.gz"
+      sha256 "e88ef2047ab422497ed59c1c4f3c06f16203beed5bc0e8a855f20d706deef9ea"
 
       define_method(:install) do
         bin.install "cptui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.6/cptui_0.1.6_darwin_arm64.tar.gz"
-      sha256 "753f791a2f869082d1276f789f851fd879fd8ef89dacfc682a23ee69ee4728c4"
+      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.7/cptui_0.1.7_darwin_arm64.tar.gz"
+      sha256 "c92a67dc21508a477fa2b48a6c7d3ebac8e421d4151d2a1ca93ec6249e4b8f14"
 
       define_method(:install) do
         bin.install "cptui"
@@ -30,15 +30,15 @@ class Cptui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.6/cptui_0.1.6_linux_amd64.tar.gz"
-      sha256 "7a5d18afc79ab1ce1d4001934eb169cc70223376f42d9d11eea92006971ddf3d"
+      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.7/cptui_0.1.7_linux_amd64.tar.gz"
+      sha256 "a7b6914116baa4ea0b50fd2e6bc8ed4ad5cb0b637928acd5158ab532c5158041"
       define_method(:install) do
         bin.install "cptui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.6/cptui_0.1.6_linux_arm64.tar.gz"
-      sha256 "8f65e867d9ec8cfc1bb42457f0928545ceaef6b5a19c23c824b92c2feffec7da"
+      url "https://github.com/BansonVuong/competitive-programming-TUI/releases/download/v0.1.7/cptui_0.1.7_linux_arm64.tar.gz"
+      sha256 "3aa2eb0977b3593527c5ae3ac38f678da82423f7d614cee4e43bd75055b281ff"
       define_method(:install) do
         bin.install "cptui"
       end
